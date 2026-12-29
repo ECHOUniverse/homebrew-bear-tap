@@ -21,7 +21,7 @@ jobs:
         run: |
           VERSION="${{ inputs.version }}"
           VERSION="${VERSION#v}"
-          URL="https://github.com/ECHOUniverse/BearTodoMenuBar/releases/download/v${VERSION}/BearTodoMenuBar.zip"
+          URL="https://github.com/ekolyn/BearTodoMenuBar/releases/download/v${VERSION}/BearTodoMenuBar.zip"
           echo "Downloading from: $URL"
           for i in 1 2 3 4 5; do
             if curl -f -L -o BearTodoMenuBar.zip "$URL"; then

@@ -2,7 +2,7 @@
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
-Homebrew Cask tap for [BearTodoMenuBar](https://github.com/ECHOUniverse/BearTodoMenuBar).
+Homebrew Cask tap for [BearTodoMenuBar](https://github.com/ekolyn/BearTodoMenuBar).
 
 macOS menu bar utility that syncs Bear note checkboxes with system Reminders.
 
@@ -10,7 +10,7 @@ macOS menu bar utility that syncs Bear note checkboxes with system Reminders.
 
 ```bash
 # Add the tap
-brew tap ECHOUniverse/bear-tap
+brew tap ekolyn/bear-tap
 
 # Install
 brew install --cask bear-todo-menu-bar
